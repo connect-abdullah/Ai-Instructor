@@ -28,6 +28,7 @@ type Companion = {
   voice?: string;
   style?: string;
   created_at?: string;
+  sessionId?: string;
 };
 
 interface CompanionListProps {
